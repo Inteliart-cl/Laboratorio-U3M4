@@ -1,0 +1,6 @@
+ desplazamiento   IoU  Dice
+              0 1.000 1.000
+              8 0.665 0.799
+             20 0.338 0.505
+             48 0.005 0.011
+Nota: mIoU requiere promediar IoU por clases; mAP exige detecciones, confianza y reglas de matching, no se sustituye por IoU.

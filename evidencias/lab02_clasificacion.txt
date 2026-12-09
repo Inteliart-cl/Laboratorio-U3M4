@@ -1,0 +1,34 @@
+
+ pedidos.csv 
+               precision    recall  f1-score   support
+
+           0       0.96      0.95      0.95        98
+           1       0.78      0.82      0.80        22
+
+    accuracy                           0.93       120
+   macro avg       0.87      0.88      0.88       120
+weighted avg       0.93      0.93      0.93       120
+
+Matriz de confusión:
+ [[93  5]
+ [ 4 18]]
+AUC: 0.929
+Umbral: 0.3 Precisión: 0.72 Recall: 0.818 F1: 0.766
+Umbral: 0.5 Precisión: 0.783 Recall: 0.818 F1: 0.8
+Umbral: 0.7 Precisión: 0.933 Recall: 0.636 F1: 0.757
+
+ incidencias.csv 
+               precision    recall  f1-score   support
+
+           0       0.71      0.76      0.74        33
+           1       0.72      0.79      0.75        33
+           2       0.89      0.76      0.82        33
+
+    accuracy                           0.77        99
+   macro avg       0.78      0.77      0.77        99
+weighted avg       0.78      0.77      0.77        99
+
+Matriz de confusión:
+ [[25  6  2]
+ [ 6 26  1]
+ [ 4  4 25]]
